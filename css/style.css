@@ -1,3 +1,15 @@
+/* Barevné schéma */
+:root {
+  color-scheme: light;
+
+  --background: #f4f6f8;
+  --surface: #ffffff;
+  --text: #222222;
+  --muted-text: #555555;
+  --border: #cccccc;
+  --link: #0056b3;
+}
+
 /* Základní nastavení */
 * {
   box-sizing: border-box;
@@ -9,8 +21,8 @@ body {
   font-family: Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
-  color: #222222;
-  background-color: #f4f6f8;
+  color: var(--text);
+  background-color: var(--background);
 }
 
 /* Hlavička */
@@ -18,8 +30,8 @@ body {
   max-width: 70rem;
   margin: 0 auto 2rem;
   padding: 1.5rem;
-  background-color: #ffffff;
-  border: 1px solid #dddddd;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 8px;
 }
 
@@ -53,7 +65,7 @@ nav ul {
 }
 
 a {
-  color: #0056b3;
+  color: var(--link);
 }
 
 /* Hlavní obsah */
@@ -69,8 +81,8 @@ section {
 .card {
   padding: 1.5rem;
   margin-bottom: 1rem;
-  background-color: #ffffff;
-  border: 1px solid #dddddd;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 8px;
 }
 
@@ -90,7 +102,7 @@ img {
 table {
   width: 100%;
   border-collapse: collapse;
-  background-color: #ffffff;
+  background-color: 	var(--surface);
 }
 
 caption {
@@ -101,7 +113,7 @@ caption {
 th,
 td {
   padding: 0.75rem;
-  border: 1px solid #cccccc;
+  border: 1px solid var(--border);
   text-align: left;
 }
 
@@ -116,17 +128,17 @@ footer {
   margin: 2rem auto 0;
   padding: 1rem;
   text-align: center;
-  color: #555555;
-  border-top: 1px solid #cccccc;
+  color: var(--muted-text);
+  border-top: 1px solid var(--border);
 }
 
 .skip-link {
   display: inline-block;
   margin-bottom: 1rem;
   padding: 0.5rem 1rem;
-  color: #000000;
-  background-color: #ffffff;
-  border: 1px solid #cccccc;
+  color: 	var(--text);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 4px;
 }
 
@@ -200,7 +212,14 @@ footer {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    color-scheme: dark;
+
+    --background: #121417;
+    --surface: #1e2329;
+    --text: #f1f3f5;
+    --muted-text: #c4cbd3;
+    --border: #59636f;
+    --link: #8ab4ff;
   }
 }
 
