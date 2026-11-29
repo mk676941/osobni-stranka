@@ -223,8 +223,52 @@ footer {
   }
 }
 
+/* Vyšší kontrast – WCAG AAA */
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --background: #ffffff;
+    --surface: #ffffff;
+    --text: #000000;
+    --muted-text: #000000;
+    --border: #000000;
+    --link: #0000a0;
+  }
+
+  /* Tmavý režim s vyšším kontrastem */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #000000;
+      --surface: #000000;
+      --text: #ffffff;
+      --muted-text: #ffffff;
+      --border: #ffffff;
+      --link: #ffff00;
+    }
+  }
+
+  /* Výraznější okraje */
+  .card,
+  .site-header,
+  th,
+  td {
+    border: 2px solid var(--border);
+  }
+
+  /* Podtržené odkazy */
+  a {
+    text-decoration: underline;
+  }
+
+  /* Odstranění obrázků a přechodů na pozadí */
+  body,
+  .site-header,
+  main,
+  section,
+  .card,
+  footer,
+  table {
+    background-image: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
