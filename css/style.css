@@ -2,7 +2,7 @@
 :root {
   color-scheme: light;
 
-  --background: #f4f6f8;
+  --background: #002c666e;
   --surface: #ffffff;
   --text: #222222;
   --muted-text: #555555;
@@ -37,6 +37,8 @@ body {
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: 8px;
+  background-color: color-mix(in srgb, var(--surface) 85%, transparent);
+  backdrop-filter: blur(8px);
 }
 
 h1 {
@@ -94,6 +96,8 @@ section {
   border: 1px solid var(--border);
   border-radius: 8px;
   animation: card-appear 0.5s ease;
+  background-color: color-mix(in srgb, var(--surface) 85%, transparent);
+backdrop-filter: blur(8px);
 }
 
 @keyframes card-appear {
@@ -308,7 +312,12 @@ footer {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card,
+  .site-header,
+  .skip-link {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
